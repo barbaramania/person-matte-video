@@ -1,0 +1,15 @@
+{
+  "name": "person-matte-video",
+  "owner": {"name": "barbaramania"},
+  "description": "Agent skill: keep a real person from video over a new or repainted background with a stable matte.",
+  "plugins": [
+    {
+      "name": "person-matte-video",
+      "source": "./",
+      "strict": false,
+      "description": "Keep a real person from video footage over a new or repainted background with a stable, clean matte (local Python pipeline).",
+      "license": "MIT",
+      "skills": ["./skills/person-matte-video"]
+    }
+  ]
+}

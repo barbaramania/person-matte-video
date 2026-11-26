@@ -1,0 +1,7 @@
+interface:
+  display_name: "Person Matte for Video"
+  short_description: "Stable person matte over a new or repainted video background"
+  default_prompt: "Use $person-matte-video to cut the person out of this footage, composite them over the new background, and fix any jumping, missing or see-through parts of the matte."
+
+policy:
+  allow_implicit_invocation: true
